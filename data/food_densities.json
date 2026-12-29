@@ -1,0 +1,9 @@
+{
+  "units": "g/mL",
+  "notes": "Illustrative starter values only, not validated reference data. Measure mass and volume for your recipe/packing style before claiming accuracy.",
+  "densities_g_per_ml": {
+    "rice": 0.75,
+    "poha": 0.55,
+    "khichdi": 0.85
+  }
+}

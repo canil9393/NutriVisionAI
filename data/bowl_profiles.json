@@ -1,0 +1,29 @@
+{
+  "units": "cm",
+  "notes": "DEMO PROFILE ONLY. Measure the inside of your own bowl and replace these radii/heights before using for estimates.",
+  "profiles": {
+    "demo_tapered_bowl": {
+      "display_name": "Demo tapered bowl (replace with measured profile)",
+      "max_height_cm": 6.0,
+      "demo_fill_height_cm": 4.0,
+      "radius_profile_cm": [
+        {
+          "height_cm": 0.0,
+          "radius_cm": 3.0
+        },
+        {
+          "height_cm": 2.0,
+          "radius_cm": 4.0
+        },
+        {
+          "height_cm": 4.0,
+          "radius_cm": 5.0
+        },
+        {
+          "height_cm": 6.0,
+          "radius_cm": 6.0
+        }
+      ]
+    }
+  }
+}
